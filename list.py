@@ -28,3 +28,25 @@ print(n_list)
 n_list.pop()
 
 print(n_list)
+
+print(len(n_list))
+
+print("1" in n_list)
+
+m_list = ["123", "2133", "123123"]
+
+n_list.extend(m_list)
+
+print(n_list)
+
+n_list.sort()
+
+print(n_list)
+
+n_list.reverse()
+
+print(n_list)
+
+n_list.pop(1)
+
+print(n_list)
