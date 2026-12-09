@@ -76,3 +76,21 @@ print(divid)
 exp = divid ** 2
 
 print(exp)
+
+modulo = 10 % 3
+
+print(modulo)
+
+print(12 + 4)
+
+def my_func():
+    print("Hello")
+
+my_func()
+
+def my_function():
+    print("Hello")
+    name = input("What is your name: ")
+    print(f"Hello {name}")
+
+my_function()
