@@ -21,5 +21,15 @@ def new_func(a, b, c):
 print(new_func(1, 3, 5))
 
 
+n = 10
+
+def my_func(n):
+    print(n)
+
+print(n)
+
+my_func(5)
+
+
 
 
