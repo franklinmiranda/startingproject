@@ -31,5 +31,56 @@ print(n)
 my_func(5)
 
 
+def summer(a, b):
+    return a + b
+
+print(summer(b=10, a=5))
+
+
+n = 100
+
+if n > 50:
+    print(n)
+
+def sum_tester(n):
+    if n > 50:
+        print("n is greater")
+    else:
+        print(f"{n}")
+
+sum_tester(100)
+
+def tester(name):
+    name = input("What is your name: ")
+
+    if name == "Franklin":
+        print(f"Hello {name}")
+    elif name == "Anna":
+        print(f"Hello {name}")
+    else:
+        print("Name not accepted")
+
+tester("John")
+tester("Franklin")
+tester("Anna")
+
+n = 50
+m = 20
+
+def tester(sum):
+    if sum < n and sum > m:
+        print(f"{sum} is between {n} and {m}")
+    else:
+        print(f"{sum} is not between {n} and {m}")
+
+tester(30)
+tester(10)
+tester(100)
+
+
+
+
+
+
 
 
