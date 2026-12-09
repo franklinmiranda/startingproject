@@ -37,3 +37,42 @@ print("This is a git test")
 
 print("second git test")
 
+n = 365
+
+new_n = float(n)
+
+print(new_n)
+
+new_n = int(new_n)
+
+print(new_n)
+
+print(type(new_n))
+
+new_n = str(new_n)
+
+print(type(new_n))
+
+num1 = 10
+
+num2 = 10
+
+sum = num1 + num2
+
+print(sum)
+
+sub = sum - 5
+
+print(sub)
+
+multi = sub * 15
+
+print(multi)
+
+divid = multi / 10
+
+print(divid)
+
+exp = divid ** 2
+
+print(exp)
